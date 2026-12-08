@@ -1,8 +1,27 @@
+[← all boards](../README.md)
+
 # CANstar IRC26 Rev1 — CAN Hub Board
 
 **Thalamus** | CANstar_IRC26_Rev1
 
 A CAN bus distribution board built around a Blue Pill (STM32F103). The idea is simple — one MCU, one CAN transceiver, and 8 CAN ports fanned out so multiple nodes on the rover can all plug into a central hub. Designed for IRC26 , boards came back from fab done by lion circuits.
+
+
+## Schematic
+
+<p align="center">
+  <img src="images/schematic-1.jpg" width="600"/>
+</p>
+
+## 3D Model / Fabricated Board
+
+<p align="center">
+  <img src="images/3d-1.jpg" width="600"/>
+</p>
+
+<p align="center">
+  <img src="images/fabricated-1.jpg" width="600"/>
+</p>
 
 ---
 

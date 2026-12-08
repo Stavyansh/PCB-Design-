@@ -1,6 +1,47 @@
+[← all boards](../README.md)
+
 # LoRa + STM32F103 Dev Board
 
 A personal hardware project — STM32F103 + RFM95W on a 4-layer PCB with CAN bus, USB-C, and a proper power protection frontend. Built to learn mixed-signal PCB design and have something useful for robotics/IoT work.
+
+
+## Schematic
+
+<p align="center">
+  <img src="images/schematic-1.jpg" width="600"/>
+</p>
+
+<p align="center">
+  <img src="images/schematic-2.jpg" width="600"/>
+</p>
+
+<p align="center">
+  <img src="images/schematic-3.jpg" width="600"/>
+</p>
+
+## Layout / Routing
+
+**Top layer**
+
+<p align="center">
+  <img src="images/layout-1.jpg" width="600"/>
+</p>
+
+**Bottom layer**
+
+<p align="center">
+  <img src="images/layout-2.jpg" width="600"/>
+</p>
+
+## 3D Model / Fabricated Board
+
+<p align="center">
+  <img src="images/3d-1.jpg" width="600"/>
+</p>
+
+<p align="center">
+  <img src="images/3d-2.jpg" width="600"/>
+</p>
 
 ---
 

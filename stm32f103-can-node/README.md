@@ -1,8 +1,37 @@
+[← all boards](../README.md)
+
 # STM32F103 CAN Node Board
 
 A minimal STM32F103-based board built around CAN bus communication, with a TPS25944 eFuse for power protection and clean 3.3V regulation. Designed as a CAN node for robotics — think motor controller interface, sensor aggregator, or general embedded node on a CAN network.
 
 Boards came back from fab (you can see them in the delivery photo — both front and back look clean).
+
+
+## Schematic
+
+<p align="center">
+  <img src="images/schematic-1.jpg" width="600"/>
+</p>
+
+<p align="center">
+  <img src="images/schematic-2.jpg" width="600"/>
+</p>
+
+## Layout / Routing
+
+<p align="center">
+  <img src="images/layout-1.jpg" width="600"/>
+</p>
+
+## 3D Model / Fabricated Board
+
+<p align="center">
+  <img src="images/3d-1.jpg" width="600"/>
+</p>
+
+<p align="center">
+  <img src="images/fabricated-1.jpg" width="600"/>
+</p>
 
 ---
 

@@ -1,8 +1,33 @@
+[← all boards](../README.md)
+
 # Raven — LoRa_IRC26_Rev1
 
 **Team Vyadh** | LoRa_IRC26_Rev1
 
 A Blue Pill carrier board that combines LoRa (RA-02/SX1278) with CAN bus passthrough and protected 5V regulation. Built for IRC26 , the idea being a wireless telemetry node that also sits on the rover's CAN network. Boards came back from fab via done by lion circuits
+
+
+## Schematic
+
+<p align="center">
+  <img src="images/schematic-1.jpg" width="600"/>
+</p>
+
+## Layout / Routing
+
+<p align="center">
+  <img src="images/layout-1.jpg" width="600"/>
+</p>
+
+## 3D Model / Fabricated Board
+
+<p align="center">
+  <img src="images/3d-1.jpg" width="600"/>
+</p>
+
+<p align="center">
+  <img src="images/fabricated-1.jpg" width="600"/>
+</p>
 
 ---
 

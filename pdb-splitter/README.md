@@ -1,3 +1,5 @@
+[← all boards](../README.md)
+
 # PDB Splitter — IRC26
 
 **Thalamus Robotics Team** | IRC26
@@ -5,6 +7,61 @@
 A power distribution board for the rover. Takes 3 independent high-current inputs (battery rails) and splits each into 2 outputs, giving 6 total output channels — all with inline current sensing and voltage monitoring brought out to ADC headers. Designed so the MCU (on a separate board) can read per-channel current and bus voltage over ADC without any external INA modules.
 
 Two revisions were fabbed — Rev 1 (Tritium) and Rev 2 (Trident) — both via Blue Dart to VIT Vellore.
+
+
+## Schematic
+
+<p align="center">
+  <img src="images/schematic-1.jpg" width="600"/>
+</p>
+
+<p align="center">
+  <img src="images/schematic-2.jpg" width="600"/>
+</p>
+
+<p align="center">
+  <img src="images/schematic-3.jpg" width="600"/>
+</p>
+
+## Layout / Routing
+
+**Rev 1 (Tritium)**
+
+<p align="center">
+  <img src="images/layout-1.jpg" width="600"/>
+</p>
+
+**Rev 2 (Trident)**
+
+<p align="center">
+  <img src="images/layout-2.jpg" width="600"/>
+</p>
+
+## 3D Model / Fabricated Board
+
+**Rev 1 (Tritium)**
+
+<p align="center">
+  <img src="images/3d-1.jpg" width="600"/>
+</p>
+
+**Rev 2 (Trident)**
+
+<p align="center">
+  <img src="images/3d-2.jpg" width="600"/>
+</p>
+
+**Rev 1 (Tritium)**
+
+<p align="center">
+  <img src="images/fabricated-1.jpg" width="600"/>
+</p>
+
+**Rev 2 (Trident)**
+
+<p align="center">
+  <img src="images/fabricated-2.jpg" width="600"/>
+</p>
 
 ---
 
