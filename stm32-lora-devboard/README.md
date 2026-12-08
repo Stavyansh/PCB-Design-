@@ -1,8 +1,10 @@
 [← all boards](../README.md)
 
-# LoRa + STM32F103 Dev Board
+# Vayu V1.0 — LoRa + STM32F103 Dev Board
 
 A personal hardware project — STM32F103 + RFM95W on a 4-layer PCB with CAN bus, USB-C, and a proper power protection frontend. Built to learn mixed-signal PCB design and have something useful for robotics/IoT work.
+
+The board has been fabricated and is being assembled: in the photo below the MCU, LoRa module, crystal, SMA connector, power stage and buttons are fitted, and the USB-C, CAN and UART/JTAG connectors are not yet.
 
 
 ## Schematic
@@ -41,6 +43,12 @@ A personal hardware project — STM32F103 + RFM95W on a 4-layer PCB with CAN bus
 
 <p align="center">
   <img src="images/3d-2.jpg" width="600"/>
+</p>
+
+**Fabricated, Vayu V1.0 (partly assembled)**
+
+<p align="center">
+  <img src="images/fabricated-1.jpg" width="600"/>
 </p>
 
 ---
