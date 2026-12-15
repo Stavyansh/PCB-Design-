@@ -6,9 +6,29 @@
 
 The rover's 24 V power distribution board, with six isolated current-sense channels. Each channel uses a Hall-effect sensor that the motor wire passes through, so nothing sits in series with the motor current: no shunt, no voltage drop and no extra heat in the power path. The sensors run from their own regulated 5 V supply, kept away from motor switching noise.
 
-The images on this page are rendered from the production Gerbers.
+The board has been fabricated and assembled, and on the bench it powers six Cytron MD20A 20 A motor drivers.
 
-## Board
+## Fabricated board
+
+<p align="center">
+  <img src="images/assembled.jpg" width="600"/>
+  <br><em>Assembled: XT60s, WCS1700 sensors, L7805 regulators and output headers fitted</em>
+</p>
+
+<p align="center">
+  <img src="images/test-setup.jpg" width="600"/>
+  <br><em>Bench test powering six Cytron MD20A motor drivers</em>
+</p>
+
+<p align="center">
+  <img src="images/fabricated-top.jpg" width="380"/>
+  <img src="images/fabricated-bottom.jpg" width="380"/>
+  <br><em>Bare board, top and bottom</em>
+</p>
+
+---
+
+## Layout (rendered from the Gerbers)
 
 <p align="center">
   <img src="images/render-top.png" width="600"/>
