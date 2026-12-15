@@ -2,6 +2,12 @@
 
 PCBs designed in Altium Designer, mostly for the IRC26 rover with Team Vyadh. Each board page shows the schematic, the layout, the 3D model or fabricated board, and then design notes: parts, power, pinout and connectors.
 
+## Latest
+
+| Teaser | Board |
+| --- | --- |
+| <img src="shakti-pdb/images/render-top.png" width="140"/> | [Shakti V1: 24 V PDB with isolated current sensing](shakti-pdb/)<br>12-XT60 main bus plus six current-sense channels using WCS1700 Hall sensors (±70 A). Three L7805 regulators give the sensors a 5 V supply isolated from motor noise, and each output is scaled to 3.3 V for the ADC. Rendered from the Gerbers. |
+
 ## Fabricated
 
 | Teaser | Board |
